@@ -1,0 +1,349 @@
+timestamp,vm_id,vm_name,os,cpu_usage,memory_usage,allocated_cpu,allocated_memory,storage,hourly_cost
+2026-11-19 10:01:28,vm-prod-web-01,Prod Web Cluster 01,Ubuntu 22.04 LTS,88.92,82.94,8,32,256,0.38
+2026-11-19 10:01:28,vm-prod-api-02,API Gateway Node 02,Ubuntu 22.04 LTS,49.34,65.7,4,16,128,0.22
+2026-11-19 10:01:28,vm-db-primary-03,Postgres Primary DB,RHEL 9.1,92.79,93.16,16,64,1024,0.85
+2026-11-19 10:01:28,vm-analytics-04,Spark Analytics Node,Debian 12,11.5,16.72,8,32,512,0.45
+2026-11-19 10:01:28,vm-staging-web-05,Staging Web Environment,Ubuntu 22.04 LTS,13.93,17.97,4,16,100,0.2
+2026-11-19 10:01:28,vm-dev-sandbox-06,Dev Sandbox Legacy,CentOS Stream 9,3.87,7.33,4,16,80,0.18
+2026-11-19 10:01:28,vm-qa-testing-07,QA Automation Runner,Windows Server 2022,50.89,52.63,8,32,200,0.52
+2026-11-19 10:01:28,vm-backup-repo-08,Cold Storage Backup Proxy,Alpine Linux,1.35,5.29,2,8,2048,0.15
+2026-11-19 10:01:28,vm-redis-cache-09,Redis Distributed Cache,Ubuntu 22.04 LTS,62.54,54.04,4,16,64,0.24
+2026-11-19 10:01:28,vm-ml-training-10,ML Inference Server,Ubuntu 22.04 LTS,91.7,91.99,16,64,512,0.95
+2026-11-19 10:01:28,vm-ci-agent-11,CI/CD Ephemeral Runner,Debian 12,2.73,9.22,4,8,100,0.14
+2026-11-19 10:01:28,vm-monitoring-12,Prometheus/Grafana Server,Ubuntu 22.04 LTS,62.02,53.97,4,16,250,0.25
+2026-11-19 16:01:28,vm-prod-web-01,Prod Web Cluster 01,Ubuntu 22.04 LTS,95.59,93.09,8,32,256,0.38
+2026-11-19 16:01:28,vm-prod-api-02,API Gateway Node 02,Ubuntu 22.04 LTS,64.54,59.53,4,16,128,0.22
+2026-11-19 16:01:28,vm-db-primary-03,Postgres Primary DB,RHEL 9.1,87.18,81.04,16,64,1024,0.85
+2026-11-19 16:01:28,vm-analytics-04,Spark Analytics Node,Debian 12,17.54,23.11,8,32,512,0.45
+2026-11-19 16:01:28,vm-staging-web-05,Staging Web Environment,Ubuntu 22.04 LTS,11.26,23.46,4,16,100,0.2
+2026-11-19 16:01:28,vm-dev-sandbox-06,Dev Sandbox Legacy,CentOS Stream 9,1.75,10.46,4,16,80,0.18
+2026-11-19 16:01:28,vm-qa-testing-07,QA Automation Runner,Windows Server 2022,44.25,66.05,8,32,200,0.52
+2026-11-19 16:01:28,vm-backup-repo-08,Cold Storage Backup Proxy,Alpine Linux,2.82,10.13,2,8,2048,0.15
+2026-11-19 16:01:28,vm-redis-cache-09,Redis Distributed Cache,Ubuntu 22.04 LTS,45.35,45.2,4,16,64,0.24
+2026-11-19 16:01:28,vm-ml-training-10,ML Inference Server,Ubuntu 22.04 LTS,87.93,93.33,16,64,512,0.95
+2026-11-19 16:01:28,vm-ci-agent-11,CI/CD Ephemeral Runner,Debian 12,4.45,9.64,4,8,100,0.14
+2026-11-19 16:01:28,vm-monitoring-12,Prometheus/Grafana Server,Ubuntu 22.04 LTS,57.33,46.56,4,16,250,0.25
+2026-11-19 22:01:28,vm-prod-web-01,Prod Web Cluster 01,Ubuntu 22.04 LTS,83.44,81.32,8,32,256,0.38
+2026-11-19 22:01:28,vm-prod-api-02,API Gateway Node 02,Ubuntu 22.04 LTS,53.52,59.6,4,16,128,0.22
+2026-11-19 22:01:28,vm-db-primary-03,Postgres Primary DB,RHEL 9.1,88.62,84.14,16,64,1024,0.85
+2026-11-19 22:01:28,vm-analytics-04,Spark Analytics Node,Debian 12,17.62,18.02,8,32,512,0.45
+2026-11-19 22:01:28,vm-staging-web-05,Staging Web Environment,Ubuntu 22.04 LTS,8.57,23.56,4,16,100,0.2
+2026-11-19 22:01:28,vm-dev-sandbox-06,Dev Sandbox Legacy,CentOS Stream 9,2.94,9.27,4,16,80,0.18
+2026-11-19 22:01:28,vm-qa-testing-07,QA Automation Runner,Windows Server 2022,48.55,48.17,8,32,200,0.52
+2026-11-19 22:01:28,vm-backup-repo-08,Cold Storage Backup Proxy,Alpine Linux,2.37,10.87,2,8,2048,0.15
+2026-11-19 22:01:28,vm-redis-cache-09,Redis Distributed Cache,Ubuntu 22.04 LTS,62.52,68.32,4,16,64,0.24
+2026-11-19 22:01:28,vm-ml-training-10,ML Inference Server,Ubuntu 22.04 LTS,87.32,94.95,16,64,512,0.95
+2026-11-19 22:01:28,vm-ci-agent-11,CI/CD Ephemeral Runner,Debian 12,2.09,10.06,4,8,100,0.14
+2026-11-19 22:01:28,vm-monitoring-12,Prometheus/Grafana Server,Ubuntu 22.04 LTS,46.34,61.56,4,16,250,0.25
+2026-11-20 04:01:28,vm-prod-web-01,Prod Web Cluster 01,Ubuntu 22.04 LTS,93.22,93.04,8,32,256,0.38
+2026-11-20 04:01:28,vm-prod-api-02,API Gateway Node 02,Ubuntu 22.04 LTS,55.63,65.81,4,16,128,0.22
+2026-11-20 04:01:28,vm-db-primary-03,Postgres Primary DB,RHEL 9.1,87.73,85.44,16,64,1024,0.85
+2026-11-20 04:01:28,vm-analytics-04,Spark Analytics Node,Debian 12,13.9,15.47,8,32,512,0.45
+2026-11-20 04:01:28,vm-staging-web-05,Staging Web Environment,Ubuntu 22.04 LTS,8.64,22.22,4,16,100,0.2
+2026-11-20 04:01:28,vm-dev-sandbox-06,Dev Sandbox Legacy,CentOS Stream 9,4.03,5.73,4,16,80,0.18
+2026-11-20 04:01:28,vm-qa-testing-07,QA Automation Runner,Windows Server 2022,61.47,57.56,8,32,200,0.52
+2026-11-20 04:01:28,vm-backup-repo-08,Cold Storage Backup Proxy,Alpine Linux,1.69,9.93,2,8,2048,0.15
+2026-11-20 04:01:28,vm-redis-cache-09,Redis Distributed Cache,Ubuntu 22.04 LTS,62.9,50.67,4,16,64,0.24
+2026-11-20 04:01:28,vm-ml-training-10,ML Inference Server,Ubuntu 22.04 LTS,83.49,88.28,16,64,512,0.95
+2026-11-20 04:01:28,vm-ci-agent-11,CI/CD Ephemeral Runner,Debian 12,3.01,5.18,4,8,100,0.14
+2026-11-20 04:01:28,vm-monitoring-12,Prometheus/Grafana Server,Ubuntu 22.04 LTS,54.2,50.28,4,16,250,0.25
+2026-11-20 10:01:28,vm-prod-web-01,Prod Web Cluster 01,Ubuntu 22.04 LTS,90.21,80.61,8,32,256,0.38
+2026-11-20 10:01:28,vm-prod-api-02,API Gateway Node 02,Ubuntu 22.04 LTS,51.92,65.86,4,16,128,0.22
+2026-11-20 10:01:28,vm-db-primary-03,Postgres Primary DB,RHEL 9.1,95.21,84.26,16,64,1024,0.85
+2026-11-20 10:01:28,vm-analytics-04,Spark Analytics Node,Debian 12,14.83,20.64,8,32,512,0.45
+2026-11-20 10:01:28,vm-staging-web-05,Staging Web Environment,Ubuntu 22.04 LTS,9.77,18.69,4,16,100,0.2
+2026-11-20 10:01:28,vm-dev-sandbox-06,Dev Sandbox Legacy,CentOS Stream 9,4.29,6.62,4,16,80,0.18
+2026-11-20 10:01:28,vm-qa-testing-07,QA Automation Runner,Windows Server 2022,50.29,54.21,8,32,200,0.52
+2026-11-20 10:01:28,vm-backup-repo-08,Cold Storage Backup Proxy,Alpine Linux,2.19,6.39,2,8,2048,0.15
+2026-11-20 10:01:28,vm-redis-cache-09,Redis Distributed Cache,Ubuntu 22.04 LTS,41.34,62.73,4,16,64,0.24
+2026-11-20 10:01:28,vm-ml-training-10,ML Inference Server,Ubuntu 22.04 LTS,91.14,81.15,16,64,512,0.95
+2026-11-20 10:01:28,vm-ci-agent-11,CI/CD Ephemeral Runner,Debian 12,2.39,7.54,4,8,100,0.14
+2026-11-20 10:01:28,vm-monitoring-12,Prometheus/Grafana Server,Ubuntu 22.04 LTS,46.32,54.54,4,16,250,0.25
+2026-11-20 16:01:28,vm-prod-web-01,Prod Web Cluster 01,Ubuntu 22.04 LTS,83.66,93.59,8,32,256,0.38
+2026-11-20 16:01:28,vm-prod-api-02,API Gateway Node 02,Ubuntu 22.04 LTS,56.39,45.16,4,16,128,0.22
+2026-11-20 16:01:28,vm-db-primary-03,Postgres Primary DB,RHEL 9.1,86.63,83.12,16,64,1024,0.85
+2026-11-20 16:01:28,vm-analytics-04,Spark Analytics Node,Debian 12,16.14,19.95,8,32,512,0.45
+2026-11-20 16:01:28,vm-staging-web-05,Staging Web Environment,Ubuntu 22.04 LTS,10.77,23.8,4,16,100,0.2
+2026-11-20 16:01:28,vm-dev-sandbox-06,Dev Sandbox Legacy,CentOS Stream 9,2.29,10.91,4,16,80,0.18
+2026-11-20 16:01:28,vm-qa-testing-07,QA Automation Runner,Windows Server 2022,68.0,48.7,8,32,200,0.52
+2026-11-20 16:01:28,vm-backup-repo-08,Cold Storage Backup Proxy,Alpine Linux,1.86,8.68,2,8,2048,0.15
+2026-11-20 16:01:28,vm-redis-cache-09,Redis Distributed Cache,Ubuntu 22.04 LTS,48.37,50.62,4,16,64,0.24
+2026-11-20 16:01:28,vm-ml-training-10,ML Inference Server,Ubuntu 22.04 LTS,92.97,94.73,16,64,512,0.95
+2026-11-20 16:01:28,vm-ci-agent-11,CI/CD Ephemeral Runner,Debian 12,3.42,9.97,4,8,100,0.14
+2026-11-20 16:01:28,vm-monitoring-12,Prometheus/Grafana Server,Ubuntu 22.04 LTS,65.85,58.51,4,16,250,0.25
+2026-11-20 22:01:28,vm-prod-web-01,Prod Web Cluster 01,Ubuntu 22.04 LTS,84.72,92.65,8,32,256,0.38
+2026-11-20 22:01:28,vm-prod-api-02,API Gateway Node 02,Ubuntu 22.04 LTS,50.42,70.89,4,16,128,0.22
+2026-11-20 22:01:28,vm-db-primary-03,Postgres Primary DB,RHEL 9.1,92.05,80.12,16,64,1024,0.85
+2026-11-20 22:01:28,vm-analytics-04,Spark Analytics Node,Debian 12,15.51,18.27,8,32,512,0.45
+2026-11-20 22:01:28,vm-staging-web-05,Staging Web Environment,Ubuntu 22.04 LTS,16.55,21.97,4,16,100,0.2
+2026-11-20 22:01:28,vm-dev-sandbox-06,Dev Sandbox Legacy,CentOS Stream 9,3.42,5.3,4,16,80,0.18
+2026-11-20 22:01:28,vm-qa-testing-07,QA Automation Runner,Windows Server 2022,57.21,69.14,8,32,200,0.52
+2026-11-20 22:01:28,vm-backup-repo-08,Cold Storage Backup Proxy,Alpine Linux,3.6,6.51,2,8,2048,0.15
+2026-11-20 22:01:28,vm-redis-cache-09,Redis Distributed Cache,Ubuntu 22.04 LTS,67.28,65.41,4,16,64,0.24
+2026-11-20 22:01:28,vm-ml-training-10,ML Inference Server,Ubuntu 22.04 LTS,85.82,85.23,16,64,512,0.95
+2026-11-20 22:01:28,vm-ci-agent-11,CI/CD Ephemeral Runner,Debian 12,1.67,10.82,4,8,100,0.14
+2026-11-20 22:01:28,vm-monitoring-12,Prometheus/Grafana Server,Ubuntu 22.04 LTS,62.41,58.15,4,16,250,0.25
+2026-11-21 04:01:28,vm-prod-web-01,Prod Web Cluster 01,Ubuntu 22.04 LTS,96.27,91.99,8,32,256,0.38
+2026-11-21 04:01:28,vm-prod-api-02,API Gateway Node 02,Ubuntu 22.04 LTS,55.1,48.57,4,16,128,0.22
+2026-11-21 04:01:28,vm-db-primary-03,Postgres Primary DB,RHEL 9.1,92.09,86.73,16,64,1024,0.85
+2026-11-21 04:01:28,vm-analytics-04,Spark Analytics Node,Debian 12,10.44,20.37,8,32,512,0.45
+2026-11-21 04:01:28,vm-staging-web-05,Staging Web Environment,Ubuntu 22.04 LTS,8.59,21.09,4,16,100,0.2
+2026-11-21 04:01:28,vm-dev-sandbox-06,Dev Sandbox Legacy,CentOS Stream 9,2.02,10.17,4,16,80,0.18
+2026-11-21 04:01:28,vm-qa-testing-07,QA Automation Runner,Windows Server 2022,56.77,65.03,8,32,200,0.52
+2026-11-21 04:01:28,vm-backup-repo-08,Cold Storage Backup Proxy,Alpine Linux,4.01,7.32,2,8,2048,0.15
+2026-11-21 04:01:28,vm-redis-cache-09,Redis Distributed Cache,Ubuntu 22.04 LTS,59.23,45.57,4,16,64,0.24
+2026-11-21 04:01:28,vm-ml-training-10,ML Inference Server,Ubuntu 22.04 LTS,84.5,87.05,16,64,512,0.95
+2026-11-21 04:01:28,vm-ci-agent-11,CI/CD Ephemeral Runner,Debian 12,2.2,6.69,4,8,100,0.14
+2026-11-21 04:01:28,vm-monitoring-12,Prometheus/Grafana Server,Ubuntu 22.04 LTS,56.56,67.44,4,16,250,0.25
+2026-11-21 10:01:28,vm-prod-web-01,Prod Web Cluster 01,Ubuntu 22.04 LTS,88.88,87.66,8,32,256,0.38
+2026-11-21 10:01:28,vm-prod-api-02,API Gateway Node 02,Ubuntu 22.04 LTS,42.62,64.44,4,16,128,0.22
+2026-11-21 10:01:28,vm-db-primary-03,Postgres Primary DB,RHEL 9.1,83.43,89.7,16,64,1024,0.85
+2026-11-21 10:01:28,vm-analytics-04,Spark Analytics Node,Debian 12,16.76,17.09,8,32,512,0.45
+2026-11-21 10:01:28,vm-staging-web-05,Staging Web Environment,Ubuntu 22.04 LTS,14.73,20.44,4,16,100,0.2
+2026-11-21 10:01:28,vm-dev-sandbox-06,Dev Sandbox Legacy,CentOS Stream 9,2.29,10.72,4,16,80,0.18
+2026-11-21 10:01:28,vm-qa-testing-07,QA Automation Runner,Windows Server 2022,59.81,65.84,8,32,200,0.52
+2026-11-21 10:01:28,vm-backup-repo-08,Cold Storage Backup Proxy,Alpine Linux,4.44,8.27,2,8,2048,0.15
+2026-11-21 10:01:28,vm-redis-cache-09,Redis Distributed Cache,Ubuntu 22.04 LTS,58.13,48.93,4,16,64,0.24
+2026-11-21 10:01:28,vm-ml-training-10,ML Inference Server,Ubuntu 22.04 LTS,89.93,81.94,16,64,512,0.95
+2026-11-21 10:01:28,vm-ci-agent-11,CI/CD Ephemeral Runner,Debian 12,4.01,8.65,4,8,100,0.14
+2026-11-21 10:01:28,vm-monitoring-12,Prometheus/Grafana Server,Ubuntu 22.04 LTS,60.95,61.48,4,16,250,0.25
+2026-11-21 16:01:28,vm-prod-web-01,Prod Web Cluster 01,Ubuntu 22.04 LTS,87.79,87.2,8,32,256,0.38
+2026-11-21 16:01:28,vm-prod-api-02,API Gateway Node 02,Ubuntu 22.04 LTS,60.08,49.49,4,16,128,0.22
+2026-11-21 16:01:28,vm-db-primary-03,Postgres Primary DB,RHEL 9.1,85.35,90.84,16,64,1024,0.85
+2026-11-21 16:01:28,vm-analytics-04,Spark Analytics Node,Debian 12,10.11,16.4,8,32,512,0.45
+2026-11-21 16:01:28,vm-staging-web-05,Staging Web Environment,Ubuntu 22.04 LTS,9.29,18.41,4,16,100,0.2
+2026-11-21 16:01:28,vm-dev-sandbox-06,Dev Sandbox Legacy,CentOS Stream 9,3.81,5.58,4,16,80,0.18
+2026-11-21 16:01:28,vm-qa-testing-07,QA Automation Runner,Windows Server 2022,54.59,65.77,8,32,200,0.52
+2026-11-21 16:01:28,vm-backup-repo-08,Cold Storage Backup Proxy,Alpine Linux,2.13,7.78,2,8,2048,0.15
+2026-11-21 16:01:28,vm-redis-cache-09,Redis Distributed Cache,Ubuntu 22.04 LTS,44.28,47.84,4,16,64,0.24
+2026-11-21 16:01:28,vm-ml-training-10,ML Inference Server,Ubuntu 22.04 LTS,82.38,86.02,16,64,512,0.95
+2026-11-21 16:01:28,vm-ci-agent-11,CI/CD Ephemeral Runner,Debian 12,4.47,7.48,4,8,100,0.14
+2026-11-21 16:01:28,vm-monitoring-12,Prometheus/Grafana Server,Ubuntu 22.04 LTS,56.33,70.0,4,16,250,0.25
+2026-11-21 22:01:28,vm-prod-web-01,Prod Web Cluster 01,Ubuntu 22.04 LTS,92.24,85.34,8,32,256,0.38
+2026-11-21 22:01:28,vm-prod-api-02,API Gateway Node 02,Ubuntu 22.04 LTS,62.32,60.07,4,16,128,0.22
+2026-11-21 22:01:28,vm-db-primary-03,Postgres Primary DB,RHEL 9.1,82.34,90.55,16,64,1024,0.85
+2026-11-21 22:01:28,vm-analytics-04,Spark Analytics Node,Debian 12,16.64,22.61,8,32,512,0.45
+2026-11-21 22:01:28,vm-staging-web-05,Staging Web Environment,Ubuntu 22.04 LTS,17.06,17.02,4,16,100,0.2
+2026-11-21 22:01:28,vm-dev-sandbox-06,Dev Sandbox Legacy,CentOS Stream 9,3.54,10.72,4,16,80,0.18
+2026-11-21 22:01:28,vm-qa-testing-07,QA Automation Runner,Windows Server 2022,60.74,50.58,8,32,200,0.52
+2026-11-21 22:01:28,vm-backup-repo-08,Cold Storage Backup Proxy,Alpine Linux,3.89,9.71,2,8,2048,0.15
+2026-11-21 22:01:28,vm-redis-cache-09,Redis Distributed Cache,Ubuntu 22.04 LTS,66.02,57.37,4,16,64,0.24
+2026-11-21 22:01:28,vm-ml-training-10,ML Inference Server,Ubuntu 22.04 LTS,90.26,93.8,16,64,512,0.95
+2026-11-21 22:01:28,vm-ci-agent-11,CI/CD Ephemeral Runner,Debian 12,2.4,9.84,4,8,100,0.14
+2026-11-21 22:01:28,vm-monitoring-12,Prometheus/Grafana Server,Ubuntu 22.04 LTS,64.39,71.05,4,16,250,0.25
+2026-11-22 04:01:28,vm-prod-web-01,Prod Web Cluster 01,Ubuntu 22.04 LTS,96.46,80.95,8,32,256,0.38
+2026-11-22 04:01:28,vm-prod-api-02,API Gateway Node 02,Ubuntu 22.04 LTS,58.43,58.43,4,16,128,0.22
+2026-11-22 04:01:28,vm-db-primary-03,Postgres Primary DB,RHEL 9.1,92.59,88.29,16,64,1024,0.85
+2026-11-22 04:01:28,vm-analytics-04,Spark Analytics Node,Debian 12,16.24,14.95,8,32,512,0.45
+2026-11-22 04:01:28,vm-staging-web-05,Staging Web Environment,Ubuntu 22.04 LTS,8.05,21.16,4,16,100,0.2
+2026-11-22 04:01:28,vm-dev-sandbox-06,Dev Sandbox Legacy,CentOS Stream 9,3.29,8.03,4,16,80,0.18
+2026-11-22 04:01:28,vm-qa-testing-07,QA Automation Runner,Windows Server 2022,51.38,71.81,8,32,200,0.52
+2026-11-22 04:01:28,vm-backup-repo-08,Cold Storage Backup Proxy,Alpine Linux,2.14,9.91,2,8,2048,0.15
+2026-11-22 04:01:28,vm-redis-cache-09,Redis Distributed Cache,Ubuntu 22.04 LTS,42.89,59.12,4,16,64,0.24
+2026-11-22 04:01:28,vm-ml-training-10,ML Inference Server,Ubuntu 22.04 LTS,91.25,83.46,16,64,512,0.95
+2026-11-22 04:01:28,vm-ci-agent-11,CI/CD Ephemeral Runner,Debian 12,1.95,10.2,4,8,100,0.14
+2026-11-22 04:01:28,vm-monitoring-12,Prometheus/Grafana Server,Ubuntu 22.04 LTS,60.34,47.33,4,16,250,0.25
+2026-11-22 10:01:28,vm-prod-web-01,Prod Web Cluster 01,Ubuntu 22.04 LTS,86.48,83.09,8,32,256,0.38
+2026-11-22 10:01:28,vm-prod-api-02,API Gateway Node 02,Ubuntu 22.04 LTS,40.2,48.51,4,16,128,0.22
+2026-11-22 10:01:28,vm-db-primary-03,Postgres Primary DB,RHEL 9.1,88.71,82.66,16,64,1024,0.85
+2026-11-22 10:01:28,vm-analytics-04,Spark Analytics Node,Debian 12,16.29,18.07,8,32,512,0.45
+2026-11-22 10:01:28,vm-staging-web-05,Staging Web Environment,Ubuntu 22.04 LTS,16.25,19.99,4,16,100,0.2
+2026-11-22 10:01:28,vm-dev-sandbox-06,Dev Sandbox Legacy,CentOS Stream 9,2.33,6.31,4,16,80,0.18
+2026-11-22 10:01:28,vm-qa-testing-07,QA Automation Runner,Windows Server 2022,57.15,45.3,8,32,200,0.52
+2026-11-22 10:01:28,vm-backup-repo-08,Cold Storage Backup Proxy,Alpine Linux,1.35,6.02,2,8,2048,0.15
+2026-11-22 10:01:28,vm-redis-cache-09,Redis Distributed Cache,Ubuntu 22.04 LTS,49.45,45.78,4,16,64,0.24
+2026-11-22 10:01:28,vm-ml-training-10,ML Inference Server,Ubuntu 22.04 LTS,93.99,94.56,16,64,512,0.95
+2026-11-22 10:01:28,vm-ci-agent-11,CI/CD Ephemeral Runner,Debian 12,2.67,6.21,4,8,100,0.14
+2026-11-22 10:01:28,vm-monitoring-12,Prometheus/Grafana Server,Ubuntu 22.04 LTS,62.96,67.03,4,16,250,0.25
+2026-11-22 16:01:28,vm-prod-web-01,Prod Web Cluster 01,Ubuntu 22.04 LTS,85.48,91.32,8,32,256,0.38
+2026-11-22 16:01:28,vm-prod-api-02,API Gateway Node 02,Ubuntu 22.04 LTS,44.95,56.81,4,16,128,0.22
+2026-11-22 16:01:28,vm-db-primary-03,Postgres Primary DB,RHEL 9.1,83.78,87.66,16,64,1024,0.85
+2026-11-22 16:01:28,vm-analytics-04,Spark Analytics Node,Debian 12,12.87,20.87,8,32,512,0.45
+2026-11-22 16:01:28,vm-staging-web-05,Staging Web Environment,Ubuntu 22.04 LTS,9.13,19.83,4,16,100,0.2
+2026-11-22 16:01:28,vm-dev-sandbox-06,Dev Sandbox Legacy,CentOS Stream 9,3.3,9.23,4,16,80,0.18
+2026-11-22 16:01:28,vm-qa-testing-07,QA Automation Runner,Windows Server 2022,65.38,54.49,8,32,200,0.52
+2026-11-22 16:01:28,vm-backup-repo-08,Cold Storage Backup Proxy,Alpine Linux,1.28,6.2,2,8,2048,0.15
+2026-11-22 16:01:28,vm-redis-cache-09,Redis Distributed Cache,Ubuntu 22.04 LTS,65.77,57.06,4,16,64,0.24
+2026-11-22 16:01:28,vm-ml-training-10,ML Inference Server,Ubuntu 22.04 LTS,90.46,88.4,16,64,512,0.95
+2026-11-22 16:01:28,vm-ci-agent-11,CI/CD Ephemeral Runner,Debian 12,1.51,6.89,4,8,100,0.14
+2026-11-22 16:01:28,vm-monitoring-12,Prometheus/Grafana Server,Ubuntu 22.04 LTS,49.93,61.44,4,16,250,0.25
+2026-11-22 22:01:28,vm-prod-web-01,Prod Web Cluster 01,Ubuntu 22.04 LTS,88.63,84.63,8,32,256,0.38
+2026-11-22 22:01:28,vm-prod-api-02,API Gateway Node 02,Ubuntu 22.04 LTS,61.11,48.42,4,16,128,0.22
+2026-11-22 22:01:28,vm-db-primary-03,Postgres Primary DB,RHEL 9.1,87.3,91.89,16,64,1024,0.85
+2026-11-22 22:01:28,vm-analytics-04,Spark Analytics Node,Debian 12,9.23,20.94,8,32,512,0.45
+2026-11-22 22:01:28,vm-staging-web-05,Staging Web Environment,Ubuntu 22.04 LTS,10.9,17.56,4,16,100,0.2
+2026-11-22 22:01:28,vm-dev-sandbox-06,Dev Sandbox Legacy,CentOS Stream 9,2.4,8.38,4,16,80,0.18
+2026-11-22 22:01:28,vm-qa-testing-07,QA Automation Runner,Windows Server 2022,59.91,48.31,8,32,200,0.52
+2026-11-22 22:01:28,vm-backup-repo-08,Cold Storage Backup Proxy,Alpine Linux,3.22,5.48,2,8,2048,0.15
+2026-11-22 22:01:28,vm-redis-cache-09,Redis Distributed Cache,Ubuntu 22.04 LTS,59.39,62.2,4,16,64,0.24
+2026-11-22 22:01:28,vm-ml-training-10,ML Inference Server,Ubuntu 22.04 LTS,93.24,93.77,16,64,512,0.95
+2026-11-22 22:01:28,vm-ci-agent-11,CI/CD Ephemeral Runner,Debian 12,2.6,8.56,4,8,100,0.14
+2026-11-22 22:01:28,vm-monitoring-12,Prometheus/Grafana Server,Ubuntu 22.04 LTS,66.08,71.13,4,16,250,0.25
+2026-11-23 04:01:28,vm-prod-web-01,Prod Web Cluster 01,Ubuntu 22.04 LTS,85.65,89.14,8,32,256,0.38
+2026-11-23 04:01:28,vm-prod-api-02,API Gateway Node 02,Ubuntu 22.04 LTS,64.12,63.65,4,16,128,0.22
+2026-11-23 04:01:28,vm-db-primary-03,Postgres Primary DB,RHEL 9.1,86.78,84.71,16,64,1024,0.85
+2026-11-23 04:01:28,vm-analytics-04,Spark Analytics Node,Debian 12,9.37,19.82,8,32,512,0.45
+2026-11-23 04:01:28,vm-staging-web-05,Staging Web Environment,Ubuntu 22.04 LTS,16.25,18.37,4,16,100,0.2
+2026-11-23 04:01:28,vm-dev-sandbox-06,Dev Sandbox Legacy,CentOS Stream 9,1.65,6.3,4,16,80,0.18
+2026-11-23 04:01:28,vm-qa-testing-07,QA Automation Runner,Windows Server 2022,61.11,66.58,8,32,200,0.52
+2026-11-23 04:01:28,vm-backup-repo-08,Cold Storage Backup Proxy,Alpine Linux,3.3,7.85,2,8,2048,0.15
+2026-11-23 04:01:28,vm-redis-cache-09,Redis Distributed Cache,Ubuntu 22.04 LTS,56.9,46.32,4,16,64,0.24
+2026-11-23 04:01:28,vm-ml-training-10,ML Inference Server,Ubuntu 22.04 LTS,90.37,83.9,16,64,512,0.95
+2026-11-23 04:01:28,vm-ci-agent-11,CI/CD Ephemeral Runner,Debian 12,1.26,8.91,4,8,100,0.14
+2026-11-23 04:01:28,vm-monitoring-12,Prometheus/Grafana Server,Ubuntu 22.04 LTS,47.43,57.95,4,16,250,0.25
+2026-11-23 10:01:28,vm-prod-web-01,Prod Web Cluster 01,Ubuntu 22.04 LTS,82.89,92.23,8,32,256,0.38
+2026-11-23 10:01:28,vm-prod-api-02,API Gateway Node 02,Ubuntu 22.04 LTS,43.99,55.73,4,16,128,0.22
+2026-11-23 10:01:28,vm-db-primary-03,Postgres Primary DB,RHEL 9.1,84.64,90.04,16,64,1024,0.85
+2026-11-23 10:01:28,vm-analytics-04,Spark Analytics Node,Debian 12,9.27,14.52,8,32,512,0.45
+2026-11-23 10:01:28,vm-staging-web-05,Staging Web Environment,Ubuntu 22.04 LTS,13.72,19.04,4,16,100,0.2
+2026-11-23 10:01:28,vm-dev-sandbox-06,Dev Sandbox Legacy,CentOS Stream 9,1.86,8.33,4,16,80,0.18
+2026-11-23 10:01:28,vm-qa-testing-07,QA Automation Runner,Windows Server 2022,57.77,54.03,8,32,200,0.52
+2026-11-23 10:01:28,vm-backup-repo-08,Cold Storage Backup Proxy,Alpine Linux,4.47,6.13,2,8,2048,0.15
+2026-11-23 10:01:28,vm-redis-cache-09,Redis Distributed Cache,Ubuntu 22.04 LTS,43.65,47.53,4,16,64,0.24
+2026-11-23 10:01:28,vm-ml-training-10,ML Inference Server,Ubuntu 22.04 LTS,91.77,88.16,16,64,512,0.95
+2026-11-23 10:01:28,vm-ci-agent-11,CI/CD Ephemeral Runner,Debian 12,3.26,8.94,4,8,100,0.14
+2026-11-23 10:01:28,vm-monitoring-12,Prometheus/Grafana Server,Ubuntu 22.04 LTS,59.82,68.03,4,16,250,0.25
+2026-11-23 16:01:28,vm-prod-web-01,Prod Web Cluster 01,Ubuntu 22.04 LTS,90.83,88.12,8,32,256,0.38
+2026-11-23 16:01:28,vm-prod-api-02,API Gateway Node 02,Ubuntu 22.04 LTS,49.47,49.12,4,16,128,0.22
+2026-11-23 16:01:28,vm-db-primary-03,Postgres Primary DB,RHEL 9.1,93.14,88.15,16,64,1024,0.85
+2026-11-23 16:01:28,vm-analytics-04,Spark Analytics Node,Debian 12,12.17,20.84,8,32,512,0.45
+2026-11-23 16:01:28,vm-staging-web-05,Staging Web Environment,Ubuntu 22.04 LTS,12.9,23.84,4,16,100,0.2
+2026-11-23 16:01:28,vm-dev-sandbox-06,Dev Sandbox Legacy,CentOS Stream 9,4.2,5.56,4,16,80,0.18
+2026-11-23 16:01:28,vm-qa-testing-07,QA Automation Runner,Windows Server 2022,61.29,45.56,8,32,200,0.52
+2026-11-23 16:01:28,vm-backup-repo-08,Cold Storage Backup Proxy,Alpine Linux,2.68,7.93,2,8,2048,0.15
+2026-11-23 16:01:28,vm-redis-cache-09,Redis Distributed Cache,Ubuntu 22.04 LTS,65.52,51.04,4,16,64,0.24
+2026-11-23 16:01:28,vm-ml-training-10,ML Inference Server,Ubuntu 22.04 LTS,92.18,84.19,16,64,512,0.95
+2026-11-23 16:01:28,vm-ci-agent-11,CI/CD Ephemeral Runner,Debian 12,1.62,8.91,4,8,100,0.14
+2026-11-23 16:01:28,vm-monitoring-12,Prometheus/Grafana Server,Ubuntu 22.04 LTS,41.94,51.61,4,16,250,0.25
+2026-11-23 22:01:28,vm-prod-web-01,Prod Web Cluster 01,Ubuntu 22.04 LTS,85.02,94.24,8,32,256,0.38
+2026-11-23 22:01:28,vm-prod-api-02,API Gateway Node 02,Ubuntu 22.04 LTS,62.85,54.96,4,16,128,0.22
+2026-11-23 22:01:28,vm-db-primary-03,Postgres Primary DB,RHEL 9.1,93.76,94.89,16,64,1024,0.85
+2026-11-23 22:01:28,vm-analytics-04,Spark Analytics Node,Debian 12,10.94,16.37,8,32,512,0.45
+2026-11-23 22:01:28,vm-staging-web-05,Staging Web Environment,Ubuntu 22.04 LTS,15.49,17.82,4,16,100,0.2
+2026-11-23 22:01:28,vm-dev-sandbox-06,Dev Sandbox Legacy,CentOS Stream 9,2.93,6.25,4,16,80,0.18
+2026-11-23 22:01:28,vm-qa-testing-07,QA Automation Runner,Windows Server 2022,65.27,65.79,8,32,200,0.52
+2026-11-23 22:01:28,vm-backup-repo-08,Cold Storage Backup Proxy,Alpine Linux,3.88,8.81,2,8,2048,0.15
+2026-11-23 22:01:28,vm-redis-cache-09,Redis Distributed Cache,Ubuntu 22.04 LTS,52.31,60.55,4,16,64,0.24
+2026-11-23 22:01:28,vm-ml-training-10,ML Inference Server,Ubuntu 22.04 LTS,91.01,87.58,16,64,512,0.95
+2026-11-23 22:01:28,vm-ci-agent-11,CI/CD Ephemeral Runner,Debian 12,4.07,9.96,4,8,100,0.14
+2026-11-23 22:01:28,vm-monitoring-12,Prometheus/Grafana Server,Ubuntu 22.04 LTS,63.1,65.15,4,16,250,0.25
+2026-11-24 04:01:28,vm-prod-web-01,Prod Web Cluster 01,Ubuntu 22.04 LTS,88.75,87.29,8,32,256,0.38
+2026-11-24 04:01:28,vm-prod-api-02,API Gateway Node 02,Ubuntu 22.04 LTS,62.35,46.1,4,16,128,0.22
+2026-11-24 04:01:28,vm-db-primary-03,Postgres Primary DB,RHEL 9.1,87.25,88.42,16,64,1024,0.85
+2026-11-24 04:01:28,vm-analytics-04,Spark Analytics Node,Debian 12,15.08,17.81,8,32,512,0.45
+2026-11-24 04:01:28,vm-staging-web-05,Staging Web Environment,Ubuntu 22.04 LTS,14.5,21.69,4,16,100,0.2
+2026-11-24 04:01:28,vm-dev-sandbox-06,Dev Sandbox Legacy,CentOS Stream 9,4.41,10.03,4,16,80,0.18
+2026-11-24 04:01:28,vm-qa-testing-07,QA Automation Runner,Windows Server 2022,59.49,60.95,8,32,200,0.52
+2026-11-24 04:01:28,vm-backup-repo-08,Cold Storage Backup Proxy,Alpine Linux,4.45,5.74,2,8,2048,0.15
+2026-11-24 04:01:28,vm-redis-cache-09,Redis Distributed Cache,Ubuntu 22.04 LTS,47.79,67.77,4,16,64,0.24
+2026-11-24 04:01:28,vm-ml-training-10,ML Inference Server,Ubuntu 22.04 LTS,86.31,80.42,16,64,512,0.95
+2026-11-24 04:01:28,vm-ci-agent-11,CI/CD Ephemeral Runner,Debian 12,3.05,9.94,4,8,100,0.14
+2026-11-24 04:01:28,vm-monitoring-12,Prometheus/Grafana Server,Ubuntu 22.04 LTS,66.85,51.74,4,16,250,0.25
+2026-11-24 10:01:28,vm-prod-web-01,Prod Web Cluster 01,Ubuntu 22.04 LTS,89.78,90.57,8,32,256,0.38
+2026-11-24 10:01:28,vm-prod-api-02,API Gateway Node 02,Ubuntu 22.04 LTS,41.54,61.16,4,16,128,0.22
+2026-11-24 10:01:28,vm-db-primary-03,Postgres Primary DB,RHEL 9.1,84.52,89.45,16,64,1024,0.85
+2026-11-24 10:01:28,vm-analytics-04,Spark Analytics Node,Debian 12,8.2,16.04,8,32,512,0.45
+2026-11-24 10:01:28,vm-staging-web-05,Staging Web Environment,Ubuntu 22.04 LTS,16.4,18.09,4,16,100,0.2
+2026-11-24 10:01:28,vm-dev-sandbox-06,Dev Sandbox Legacy,CentOS Stream 9,2.59,5.13,4,16,80,0.18
+2026-11-24 10:01:28,vm-qa-testing-07,QA Automation Runner,Windows Server 2022,62.56,50.75,8,32,200,0.52
+2026-11-24 10:01:28,vm-backup-repo-08,Cold Storage Backup Proxy,Alpine Linux,3.02,8.01,2,8,2048,0.15
+2026-11-24 10:01:28,vm-redis-cache-09,Redis Distributed Cache,Ubuntu 22.04 LTS,45.12,50.91,4,16,64,0.24
+2026-11-24 10:01:28,vm-ml-training-10,ML Inference Server,Ubuntu 22.04 LTS,88.84,84.9,16,64,512,0.95
+2026-11-24 10:01:28,vm-ci-agent-11,CI/CD Ephemeral Runner,Debian 12,2.44,7.13,4,8,100,0.14
+2026-11-24 10:01:28,vm-monitoring-12,Prometheus/Grafana Server,Ubuntu 22.04 LTS,55.62,63.87,4,16,250,0.25
+2026-11-24 16:01:28,vm-prod-web-01,Prod Web Cluster 01,Ubuntu 22.04 LTS,94.37,86.11,8,32,256,0.38
+2026-11-24 16:01:28,vm-prod-api-02,API Gateway Node 02,Ubuntu 22.04 LTS,65.9,63.23,4,16,128,0.22
+2026-11-24 16:01:28,vm-db-primary-03,Postgres Primary DB,RHEL 9.1,83.82,91.87,16,64,1024,0.85
+2026-11-24 16:01:28,vm-analytics-04,Spark Analytics Node,Debian 12,9.28,21.16,8,32,512,0.45
+2026-11-24 16:01:28,vm-staging-web-05,Staging Web Environment,Ubuntu 22.04 LTS,9.42,20.02,4,16,100,0.2
+2026-11-24 16:01:28,vm-dev-sandbox-06,Dev Sandbox Legacy,CentOS Stream 9,2.58,5.16,4,16,80,0.18
+2026-11-24 16:01:28,vm-qa-testing-07,QA Automation Runner,Windows Server 2022,61.27,66.48,8,32,200,0.52
+2026-11-24 16:01:28,vm-backup-repo-08,Cold Storage Backup Proxy,Alpine Linux,2.86,5.84,2,8,2048,0.15
+2026-11-24 16:01:28,vm-redis-cache-09,Redis Distributed Cache,Ubuntu 22.04 LTS,47.25,66.72,4,16,64,0.24
+2026-11-24 16:01:28,vm-ml-training-10,ML Inference Server,Ubuntu 22.04 LTS,91.94,85.23,16,64,512,0.95
+2026-11-24 16:01:28,vm-ci-agent-11,CI/CD Ephemeral Runner,Debian 12,1.37,7.22,4,8,100,0.14
+2026-11-24 16:01:28,vm-monitoring-12,Prometheus/Grafana Server,Ubuntu 22.04 LTS,44.35,55.47,4,16,250,0.25
+2026-11-24 22:01:28,vm-prod-web-01,Prod Web Cluster 01,Ubuntu 22.04 LTS,90.86,81.82,8,32,256,0.38
+2026-11-24 22:01:28,vm-prod-api-02,API Gateway Node 02,Ubuntu 22.04 LTS,50.26,46.93,4,16,128,0.22
+2026-11-24 22:01:28,vm-db-primary-03,Postgres Primary DB,RHEL 9.1,82.44,87.14,16,64,1024,0.85
+2026-11-24 22:01:28,vm-analytics-04,Spark Analytics Node,Debian 12,8.73,21.8,8,32,512,0.45
+2026-11-24 22:01:28,vm-staging-web-05,Staging Web Environment,Ubuntu 22.04 LTS,12.62,18.8,4,16,100,0.2
+2026-11-24 22:01:28,vm-dev-sandbox-06,Dev Sandbox Legacy,CentOS Stream 9,3.56,10.84,4,16,80,0.18
+2026-11-24 22:01:28,vm-qa-testing-07,QA Automation Runner,Windows Server 2022,42.67,46.72,8,32,200,0.52
+2026-11-24 22:01:28,vm-backup-repo-08,Cold Storage Backup Proxy,Alpine Linux,2.3,9.83,2,8,2048,0.15
+2026-11-24 22:01:28,vm-redis-cache-09,Redis Distributed Cache,Ubuntu 22.04 LTS,51.11,60.59,4,16,64,0.24
+2026-11-24 22:01:28,vm-ml-training-10,ML Inference Server,Ubuntu 22.04 LTS,89.69,84.36,16,64,512,0.95
+2026-11-24 22:01:28,vm-ci-agent-11,CI/CD Ephemeral Runner,Debian 12,2.66,10.57,4,8,100,0.14
+2026-11-24 22:01:28,vm-monitoring-12,Prometheus/Grafana Server,Ubuntu 22.04 LTS,52.48,63.06,4,16,250,0.25
+2026-11-25 04:01:28,vm-prod-web-01,Prod Web Cluster 01,Ubuntu 22.04 LTS,86.34,90.53,8,32,256,0.38
+2026-11-25 04:01:28,vm-prod-api-02,API Gateway Node 02,Ubuntu 22.04 LTS,52.94,46.45,4,16,128,0.22
+2026-11-25 04:01:28,vm-db-primary-03,Postgres Primary DB,RHEL 9.1,85.17,85.14,16,64,1024,0.85
+2026-11-25 04:01:28,vm-analytics-04,Spark Analytics Node,Debian 12,17.57,23.71,8,32,512,0.45
+2026-11-25 04:01:28,vm-staging-web-05,Staging Web Environment,Ubuntu 22.04 LTS,13.15,23.58,4,16,100,0.2
+2026-11-25 04:01:28,vm-dev-sandbox-06,Dev Sandbox Legacy,CentOS Stream 9,1.98,7.44,4,16,80,0.18
+2026-11-25 04:01:28,vm-qa-testing-07,QA Automation Runner,Windows Server 2022,47.46,70.93,8,32,200,0.52
+2026-11-25 04:01:28,vm-backup-repo-08,Cold Storage Backup Proxy,Alpine Linux,2.65,8.13,2,8,2048,0.15
+2026-11-25 04:01:28,vm-redis-cache-09,Redis Distributed Cache,Ubuntu 22.04 LTS,61.69,51.26,4,16,64,0.24
+2026-11-25 04:01:28,vm-ml-training-10,ML Inference Server,Ubuntu 22.04 LTS,85.0,92.68,16,64,512,0.95
+2026-11-25 04:01:28,vm-ci-agent-11,CI/CD Ephemeral Runner,Debian 12,2.92,8.96,4,8,100,0.14
+2026-11-25 04:01:28,vm-monitoring-12,Prometheus/Grafana Server,Ubuntu 22.04 LTS,62.31,58.8,4,16,250,0.25
+2026-11-25 10:01:28,vm-prod-web-01,Prod Web Cluster 01,Ubuntu 22.04 LTS,86.84,91.66,8,32,256,0.38
+2026-11-25 10:01:28,vm-prod-api-02,API Gateway Node 02,Ubuntu 22.04 LTS,53.86,71.53,4,16,128,0.22
+2026-11-25 10:01:28,vm-db-primary-03,Postgres Primary DB,RHEL 9.1,82.87,87.37,16,64,1024,0.85
+2026-11-25 10:01:28,vm-analytics-04,Spark Analytics Node,Debian 12,8.97,16.56,8,32,512,0.45
+2026-11-25 10:01:28,vm-staging-web-05,Staging Web Environment,Ubuntu 22.04 LTS,10.36,15.49,4,16,100,0.2
+2026-11-25 10:01:28,vm-dev-sandbox-06,Dev Sandbox Legacy,CentOS Stream 9,2.31,9.79,4,16,80,0.18
+2026-11-25 10:01:28,vm-qa-testing-07,QA Automation Runner,Windows Server 2022,48.11,50.37,8,32,200,0.52
+2026-11-25 10:01:28,vm-backup-repo-08,Cold Storage Backup Proxy,Alpine Linux,1.65,10.45,2,8,2048,0.15
+2026-11-25 10:01:28,vm-redis-cache-09,Redis Distributed Cache,Ubuntu 22.04 LTS,67.58,65.27,4,16,64,0.24
+2026-11-25 10:01:28,vm-ml-training-10,ML Inference Server,Ubuntu 22.04 LTS,83.72,87.57,16,64,512,0.95
+2026-11-25 10:01:28,vm-ci-agent-11,CI/CD Ephemeral Runner,Debian 12,1.91,8.84,4,8,100,0.14
+2026-11-25 10:01:28,vm-monitoring-12,Prometheus/Grafana Server,Ubuntu 22.04 LTS,42.63,48.15,4,16,250,0.25
+2026-11-25 16:01:28,vm-prod-web-01,Prod Web Cluster 01,Ubuntu 22.04 LTS,83.15,93.91,8,32,256,0.38
+2026-11-25 16:01:28,vm-prod-api-02,API Gateway Node 02,Ubuntu 22.04 LTS,66.21,71.3,4,16,128,0.22
+2026-11-25 16:01:28,vm-db-primary-03,Postgres Primary DB,RHEL 9.1,88.3,83.58,16,64,1024,0.85
+2026-11-25 16:01:28,vm-analytics-04,Spark Analytics Node,Debian 12,15.07,23.01,8,32,512,0.45
+2026-11-25 16:01:28,vm-staging-web-05,Staging Web Environment,Ubuntu 22.04 LTS,17.82,14.74,4,16,100,0.2
+2026-11-25 16:01:28,vm-dev-sandbox-06,Dev Sandbox Legacy,CentOS Stream 9,3.17,6.3,4,16,80,0.18
+2026-11-25 16:01:28,vm-qa-testing-07,QA Automation Runner,Windows Server 2022,47.81,62.09,8,32,200,0.52
+2026-11-25 16:01:28,vm-backup-repo-08,Cold Storage Backup Proxy,Alpine Linux,2.79,8.89,2,8,2048,0.15
+2026-11-25 16:01:28,vm-redis-cache-09,Redis Distributed Cache,Ubuntu 22.04 LTS,52.85,50.23,4,16,64,0.24
+2026-11-25 16:01:28,vm-ml-training-10,ML Inference Server,Ubuntu 22.04 LTS,92.21,81.58,16,64,512,0.95
+2026-11-25 16:01:28,vm-ci-agent-11,CI/CD Ephemeral Runner,Debian 12,3.19,10.28,4,8,100,0.14
+2026-11-25 16:01:28,vm-monitoring-12,Prometheus/Grafana Server,Ubuntu 22.04 LTS,55.21,53.86,4,16,250,0.25
+2026-11-25 22:01:28,vm-prod-web-01,Prod Web Cluster 01,Ubuntu 22.04 LTS,89.53,85.65,8,32,256,0.38
+2026-11-25 22:01:28,vm-prod-api-02,API Gateway Node 02,Ubuntu 22.04 LTS,67.67,59.58,4,16,128,0.22
+2026-11-25 22:01:28,vm-db-primary-03,Postgres Primary DB,RHEL 9.1,82.76,94.83,16,64,1024,0.85
+2026-11-25 22:01:28,vm-analytics-04,Spark Analytics Node,Debian 12,17.86,20.35,8,32,512,0.45
+2026-11-25 22:01:28,vm-staging-web-05,Staging Web Environment,Ubuntu 22.04 LTS,15.88,22.52,4,16,100,0.2
+2026-11-25 22:01:28,vm-dev-sandbox-06,Dev Sandbox Legacy,CentOS Stream 9,1.97,10.32,4,16,80,0.18
+2026-11-25 22:01:28,vm-qa-testing-07,QA Automation Runner,Windows Server 2022,62.73,56.82,8,32,200,0.52
+2026-11-25 22:01:28,vm-backup-repo-08,Cold Storage Backup Proxy,Alpine Linux,3.15,8.12,2,8,2048,0.15
+2026-11-25 22:01:28,vm-redis-cache-09,Redis Distributed Cache,Ubuntu 22.04 LTS,62.99,45.0,4,16,64,0.24
+2026-11-25 22:01:28,vm-ml-training-10,ML Inference Server,Ubuntu 22.04 LTS,87.55,90.04,16,64,512,0.95
+2026-11-25 22:01:28,vm-ci-agent-11,CI/CD Ephemeral Runner,Debian 12,2.5,11.0,4,8,100,0.14
+2026-11-25 22:01:28,vm-monitoring-12,Prometheus/Grafana Server,Ubuntu 22.04 LTS,63.86,54.94,4,16,250,0.25
+2026-11-26 04:01:28,vm-prod-web-01,Prod Web Cluster 01,Ubuntu 22.04 LTS,89.66,87.93,8,32,256,0.38
+2026-11-26 04:01:28,vm-prod-api-02,API Gateway Node 02,Ubuntu 22.04 LTS,59.73,63.13,4,16,128,0.22
+2026-11-26 04:01:28,vm-db-primary-03,Postgres Primary DB,RHEL 9.1,87.9,94.1,16,64,1024,0.85
+2026-11-26 04:01:28,vm-analytics-04,Spark Analytics Node,Debian 12,14.82,22.31,8,32,512,0.45
+2026-11-26 04:01:28,vm-staging-web-05,Staging Web Environment,Ubuntu 22.04 LTS,9.54,21.15,4,16,100,0.2
+2026-11-26 04:01:28,vm-dev-sandbox-06,Dev Sandbox Legacy,CentOS Stream 9,3.33,5.79,4,16,80,0.18
+2026-11-26 04:01:28,vm-qa-testing-07,QA Automation Runner,Windows Server 2022,55.42,66.01,8,32,200,0.52
+2026-11-26 04:01:28,vm-backup-repo-08,Cold Storage Backup Proxy,Alpine Linux,2.28,6.37,2,8,2048,0.15
+2026-11-26 04:01:28,vm-redis-cache-09,Redis Distributed Cache,Ubuntu 22.04 LTS,41.45,49.65,4,16,64,0.24
+2026-11-26 04:01:28,vm-ml-training-10,ML Inference Server,Ubuntu 22.04 LTS,93.11,87.37,16,64,512,0.95
+2026-11-26 04:01:28,vm-ci-agent-11,CI/CD Ephemeral Runner,Debian 12,4.3,10.75,4,8,100,0.14
+2026-11-26 04:01:28,vm-monitoring-12,Prometheus/Grafana Server,Ubuntu 22.04 LTS,53.12,70.56,4,16,250,0.25
+2026-11-26 10:01:28,vm-prod-web-01,Prod Web Cluster 01,Ubuntu 22.04 LTS,84.86,91.5,8,32,256,0.38
+2026-11-26 10:01:28,vm-prod-api-02,API Gateway Node 02,Ubuntu 22.04 LTS,59.43,65.81,4,16,128,0.22
+2026-11-26 10:01:28,vm-db-primary-03,Postgres Primary DB,RHEL 9.1,92.06,87.25,16,64,1024,0.85
+2026-11-26 10:01:28,vm-analytics-04,Spark Analytics Node,Debian 12,16.12,16.28,8,32,512,0.45
+2026-11-26 10:01:28,vm-staging-web-05,Staging Web Environment,Ubuntu 22.04 LTS,11.01,19.1,4,16,100,0.2
+2026-11-26 10:01:28,vm-dev-sandbox-06,Dev Sandbox Legacy,CentOS Stream 9,1.23,10.7,4,16,80,0.18
+2026-11-26 10:01:28,vm-qa-testing-07,QA Automation Runner,Windows Server 2022,40.09,64.9,8,32,200,0.52
+2026-11-26 10:01:28,vm-backup-repo-08,Cold Storage Backup Proxy,Alpine Linux,4.45,10.73,2,8,2048,0.15
+2026-11-26 10:01:28,vm-redis-cache-09,Redis Distributed Cache,Ubuntu 22.04 LTS,52.55,71.03,4,16,64,0.24
+2026-11-26 10:01:28,vm-ml-training-10,ML Inference Server,Ubuntu 22.04 LTS,87.54,80.77,16,64,512,0.95
+2026-11-26 10:01:28,vm-ci-agent-11,CI/CD Ephemeral Runner,Debian 12,1.95,5.93,4,8,100,0.14
+2026-11-26 10:01:28,vm-monitoring-12,Prometheus/Grafana Server,Ubuntu 22.04 LTS,47.41,47.33,4,16,250,0.25
